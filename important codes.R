@@ -1,3 +1,7 @@
+#Canva:
+#email: 439boldogasszony@gmail.com
+#kod: 439canva!
+
 #Adattisztítás
 
 rm(list = ls())
@@ -1097,7 +1101,10 @@ dev.off()
 #                 #
 ###################
 
+library(nnet)
+model <- multinom(Species ~ Sepal.Length + Sepal.Width, data = iris)
 
+predict(model_lm, new_data, interval = "prediction", level = 0.95)
 
 rm(list=ls())
 setwd("C:/Users/ogyj2/Desktop/Corvinus/suli/3. felev/öko1/Madari")
@@ -1182,4 +1189,5 @@ library(dplyr)
 
 df <- df %>%
   rename(new_name = old_name)
+
 
